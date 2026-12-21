@@ -197,6 +197,7 @@ A curated collection of AI tools by category.
 - [Coda](https://coda.io)
 - [Trello](https://trello.com)
 - [Bardeen](https://www.bardeen.ai)
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ## Automation and AI Agents
 
