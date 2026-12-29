@@ -129,6 +129,7 @@ A curated collection of AI tools by category.
 - [Synthesia](https://www.synthesia.io)
 - [HeyGen](https://www.heygen.com)
 - [Pika](https://pika.art)
+- [LobbyClip](https://www.lobbyclip.com/) — Two-photo hotel-lobby duo videos; free layout previews and paid MP4 generation.
 - [Kling AI](https://klingai.com)
 - [OpenAI Sora](https://openai.com/sora)
 - [Luma AI](https://lumalabs.ai)
